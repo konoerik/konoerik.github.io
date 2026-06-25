@@ -1,0 +1,1 @@
+Just my personal website, built from scratch using HTML and CSS alone.

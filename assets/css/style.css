@@ -1,0 +1,12 @@
+body {
+  font-family: monospace;     
+  font-size: 18px;
+  line-height: 1.6;
+  color: black;
+}
+
+:root {
+  max-width: 700px;     /* keeps text lines readable */
+  margin: 0 auto;       /* centers it horizontally */
+  padding: 0 20px;      /* edge breathing room on small screens */
+}
