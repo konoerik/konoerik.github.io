@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Writing">
+    <title>k/20260702</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../about.html">About</a>
+            <a href="../projects.html">Projects</a>
+            <a href="index.html">Blog</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Linux on 2018 Mac Mini</h1>
+        <time datetime="2026-07-02">2026-07-02</time>
+        <p>My 2018 Intel Mac Mini has been sitting idle the last couple of years. I got a pretty generous configuration at the time - i7 6-core, 16GB of memory, 1TB SSD - but it started getting sluggish with Apple moving their attention to M-series. My base 8GB M2 MacBook Air in comparison is so much snappier. Not fair.</p>
+
+        <p>Luckily the components are pretty generic, as far as Linux support goes, with the exception of the custom T2 security chip. For my mac mini, this means most things work out of the box with a sufficiently recent kernel but I need the proprietary firmware for the Broadcom WiFi / Bluetooth adapter. The FW can be extracted from macOS itself using the process outlined in <a href=https://wiki.t2linux.org>T2 Linux</a> however, so the overall setup becomes very easy once Secure Boot is disabled. I choose to install Ubuntu 26.04. It is an LTS release, so should be stable and running well for some time.</p>
+
+        <p>I use Ubuntu, Fedora and other Linux distros at work regularly, but it is mostly for development work and usually remotely (or on WSL more recently). However, I have not really used a Linux distro as my mainly driver for over a decade. Things have changed a lot.</p>
+
+        <p>GNOME and KDE are diverging further and further. Having a pure GNOME environment means living with the design choices imposed by recent GTK4/libadwaita HIG which are simply too austere; everything hidden under a hamburger menu on a desktop app is not great. On the other hand, KDE apps are overflowing with menus and customization options that is just overwhelming.</p>
+
+        <p>The other divide that I was not aware of is the Snap vs Flatpak packaging. I had seen the 'snap install' recommendations on Ubuntu before. I figured it was a convenience thing by Canonical especially for server-related technologies and apps. I had no idea the rest of the open source community disliked it so much they came up with their own implementation. From what I understand, the reaction was towards the closed ecosystem - Canonical controlling the only method of distributing snaps. I'm not sure what to make of either snaps or flatpaks yet. I need to do some more research. From a first look, I see multiple ways to install software. Maybe it is good, maybe not. It is confusing for sure.</p>
+
+        <p>In any case, I am happy to have this machine running with little effort. Other that writing for this blog, I have a couple ideas in mind to explore and write about, starting with an experiment in DRM-free media.</p>
+
+    </main>
+    <br>
+    <hr>
+    <footer>
+    </footer>
+</body>
+
+</html>
